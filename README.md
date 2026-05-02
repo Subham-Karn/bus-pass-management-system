@@ -19,7 +19,7 @@ A full-stack web application for managing bus passes — students and commuters 
 ## Project Structure
 
 ```
-bpms/
+bus-pass-management-system/
 ├── artifacts/
 │   ├── api-server/          # Express 5 REST API (port 8080)
 │   └── bus-pass/            # React + Vite frontend (port 3000)
@@ -50,11 +50,12 @@ Before you start, make sure you have:
 ## Step 1 — Extract & Install
 
 Extract the downloaded archive and install all dependencies:
-
+Note if you dont have download pnpm then install
+```
+npm install -g pnpm   
+```
 ```powershell
 # Windows (PowerShell)
-tar -xzf bus-pass-management-system.tar.gz
-cd bpms
 pnpm install
 ```
 
